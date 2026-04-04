@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/tellylinker-hr-demo/static/css/main.a12b55f8.css",
+    "main.js": "/tellylinker-hr-demo/static/js/main.7b684885.js",
+    "static/js/453.af205ec6.chunk.js": "/tellylinker-hr-demo/static/js/453.af205ec6.chunk.js",
+    "index.html": "/tellylinker-hr-demo/index.html",
+    "main.a12b55f8.css.map": "/tellylinker-hr-demo/static/css/main.a12b55f8.css.map",
+    "main.7b684885.js.map": "/tellylinker-hr-demo/static/js/main.7b684885.js.map",
+    "453.af205ec6.chunk.js.map": "/tellylinker-hr-demo/static/js/453.af205ec6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a12b55f8.css",
+    "static/js/main.7b684885.js"
+  ]
+}
